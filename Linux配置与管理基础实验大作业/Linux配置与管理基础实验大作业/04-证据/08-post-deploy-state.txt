@@ -1,0 +1,74 @@
+## Thu Nov 26 05:56:24 PM CST 2026 post-deploy baseline delta
+### listeners
+tcp 0.0.0.0:12363 users:(("dht_node",pid=1540015,fd=9))
+tcp 0.0.0.0:5246 users:(("sshd",pid=1525452,fd=3))
+tcp 0.0.0.0:80 users:(("nginx",pid=2115943,fd=9),("nginx",pid=2115942,fd=9),("nginx",pid=44662,fd=9))
+tcp 0.0.0.0:888 users:(("nginx",pid=2115943,fd=8),("nginx",pid=2115942,fd=8),("nginx",pid=44662,fd=8))
+tcp *:10118 users:(("BT-Panel",pid=1895412,fd=6))
+tcp 10.23.10.1:139 users:(("smbd",pid=2116424,fd=30))
+tcp 10.23.10.1:445 users:(("smbd",pid=2116424,fd=29))
+tcp [::1]:139 users:(("smbd",pid=2116424,fd=34))
+tcp [::1]:25 users:(("master",pid=1507,fd=14))
+tcp 127.0.0.1:139 users:(("smbd",pid=2116424,fd=32))
+tcp 127.0.0.1:19883 users:(("dht_node",pid=1540015,fd=11))
+tcp 127.0.0.1:25 users:(("master",pid=1507,fd=13))
+tcp 127.0.0.1:39683 users:(("containerd",pid=803040,fd=7))
+tcp 127.0.0.1:445 users:(("smbd",pid=2116424,fd=31))
+tcp 127.0.0.1:8080 users:(("httpd",pid=2115798,fd=3),("httpd",pid=2115787,fd=3),("httpd",pid=2115765,fd=3),("httpd",pid=2115762,fd=3))
+tcp [::1]:445 users:(("smbd",pid=2116424,fd=33))
+tcp *:3306 users:(("mysqld",pid=50390,fd=32))
+tcp [::]:5246 users:(("sshd",pid=1525452,fd=4))
+tcp [::]:80 users:(("nginx",pid=2115943,fd=22),("nginx",pid=2115942,fd=22),("nginx",pid=44662,fd=22))
+udp 0.0.0.0:51820 
+udp 127.0.0.1:323 users:(("chronyd",pid=726,fd=5))
+udp [::1]:323 users:(("chronyd",pid=726,fd=6))
+udp [::]:51820 
+
+### new 445 binding check (must NOT be eth0)
+LISTEN 0      50        10.23.10.1:445        0.0.0.0:*    users:(("smbd",pid=2116424,fd=29))                                                                                 
+LISTEN 0      50         127.0.0.1:445        0.0.0.0:*    users:(("smbd",pid=2116424,fd=31))                                                                                 
+LISTEN 0      50             [::1]:445           [::]:*    users:(("smbd",pid=2116424,fd=33))                                                                                 
+
+### new 8080
+LISTEN 0      511        127.0.0.1:8080       0.0.0.0:*    users:(("httpd",pid=2115798,fd=3),("httpd",pid=2115787,fd=3),("httpd",pid=2115765,fd=3),("httpd",pid=2115762,fd=3))
+
+### wg
+interface: wg0
+  public key: s5KjvDDH6a3Atukl3pKxMM8V7ahQhyE3WpbvLHhtzwE=
+  private key: (hidden)
+  listening port: 51820
+
+### firewalld public (unchanged: no 51820, no 445)
+20/tcp 21/tcp 22/tcp 80/tcp 443/tcp 3000/tcp 5246/tcp 8888/tcp 10118/tcp 12361-12363/tcp 23575/tcp 39000-40000/tcp
+
+### existing nginx vhosts
+-rw------- 1 root root  119 Sep 29 16:33 /www/server/panel/vhost/nginx/0.default.conf
+-rw------- 1 root root  287 Jun 12 14:48 /www/server/panel/vhost/nginx/0.fastcgi_cache.conf
+-rw------- 1 root root 2051 Sep 29 15:10 /www/server/panel/vhost/nginx/0.site_total_log_format.conf
+-rw------- 1 root root   77 Jun 12 14:48 /www/server/panel/vhost/nginx/0.websocket.conf
+-rw------- 1 root root 2609 Sep 29 16:33 /www/server/panel/vhost/nginx/203.0.113.10.conf
+-rw------- 1 root root 2209 Nov 15 23:17 /www/server/panel/vhost/nginx/ai_stackmint.conf
+-rw------- 1 root root 1835 Nov 13 11:55 /www/server/panel/vhost/nginx/phpfpm_status.conf
+-rw------- 1 root root 1015 Nov 26 17:53 /www/server/panel/vhost/nginx/rd-course.conf
+-rw------- 1 root root  169 Sep 29 15:08 /www/server/panel/vhost/nginx/waf2monitor_data.conf
+
+### existing sites (sanity)
+static404=404
+stackmint=502
+
+### sshd and panel still listening
+LISTEN 0      128          0.0.0.0:5246       0.0.0.0:*    users:(("sshd",pid=1525452,fd=3))                                                                                  
+LISTEN 0      100                *:10118            *:*    users:(("BT-Panel",pid=1895412,fd=6))                                                                              
+LISTEN 0      128             [::]:5246          [::]:*    users:(("sshd",pid=1525452,fd=4))                                                                                  
+
+### mounts
+
+### lvs
+  LV     VG     Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_web vg_web -wi-ao---- 7.00g                                                    
+
+### users created
+dev01:993:990
+dev02:992:989
+reader01:991:988
+outsider01:990:987

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于 · Linux课程大作业 · 学号 2024215314</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">星桥<span>研发</span></div>
+    <nav><ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="cases/telemetry-gateway.html">工业网关案例</a></li>
+      <li><a href="cases/mobile-inspection.html">移动巡检案例</a></li>
+      <li><a href="about.html">关于</a></li>
+      <li><a href="changelog.html">发布日志</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="container article">
+  <h1>关于</h1>
+  <table class="meta">
+    <tr><th>课程</th><td>Linux 课程大作业</td></tr>
+    <tr><th>学号</th><td>2024215314</td></tr>
+    <tr><th>作业内容</th><td>星桥研发交付平台 · 宿主机隔离式临时部署</td></tr>
+    <tr><th>访问入口</th><td>rd-2024215314.ccnu-cybersec.cloud（HTTP · TCP 80）</td></tr>
+    <tr><th>当前版本</th><td>v1.2.0 · RD-003</td></tr>
+  </table>
+
+  <h2>本项目概况</h2>
+  <p>本项目在一台 CloudLinux/OpenCloudOS 9.6 云服务器上，于不干扰既有业务的前提下，临时搭建一套课程演示用的研发交付环境：由 WireGuard 提供运维与研发的加密隧道入口，Samba 按组提供共享目录的分级读写，Nginx 承担域名接入并把请求反向代理到仅监听回环地址的 Apache，站点内容存放于独立 LVM 逻辑卷（XFS）上，具备在线扩容能力；发布、回滚、备份、巡检均由 systemd 定时任务与脚本自动化完成。</p>
+  <p>站点本身为静态 HTML/CSS/JS 页面，内容为工业遥测与移动巡检两个演示案例，数据与案例均为示意。</p>
+
+  <h2>部署与运维要点</h2>
+  <ul>
+    <li>Web 层：Apache 2.4.69 仅监听 127.0.0.1:8080，作为课程站后端；Nginx 在 80 端口按域名转发，未改动既有站点。</li>
+    <li>存储：环回文件模拟块设备 → LVM 逻辑卷 → XFS，已实测在线扩容 5G 至 7G，样本文件 SHA-256 前后一致。</li>
+    <li>权限：共享目录按 rddev（可写）/ rdread（只读）分组隔离，目录启用 setgid 与 ACL，未授权账号无法登录。</li>
+    <li>发布：候选目录经脚本校验后原子切换软链接，支持一键回滚，失败自动回退。</li>
+    <li>运维：巡检每 5 分钟、备份每日 02:30，均由 systemd timer 驱动并留存日志。</li>
+  </ul>
+
+  <h2>说明</h2>
+  <p>本页信息仅用于课程作业验收。服务器上的既有站点、SSH 与面板入口保持不变，作业新增项在验收完成后按回滚清单撤销。</p>
+</main>
+<footer><div class="foot"><span>星桥研发 · 演示样本 · 发布单 RD-003</span><span>版本 <span class="ver">v1.2.0 · RD-003</span></span></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

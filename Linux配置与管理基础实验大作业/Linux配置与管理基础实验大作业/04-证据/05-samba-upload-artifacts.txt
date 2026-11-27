@@ -1,0 +1,48 @@
+## 2026-11-26T17:58:29+08:00 RD-001 upload artifacts (dev01 via SMB, wg0)
+### uploaded tree with owner/acl
+2770 dev01:rddev 21 /srv/web_data/workspace/frontend/RD-001/js
+2770 dev01:rddev 23 /srv/web_data/workspace/frontend/RD-001/css
+2770 dev01:rddev 66 /srv/web_data/workspace/frontend/RD-001/cases
+2770 root:rddev 134 /srv/web_data/workspace/frontend/RD-001
+770 dev01:rddev 1321 /srv/web_data/workspace/frontend/RD-001/changelog.html
+770 dev01:rddev 1431 /srv/web_data/workspace/frontend/RD-001/about.html
+770 dev01:rddev 1577 /srv/web_data/workspace/frontend/RD-001/cases/mobile-inspection.html
+770 dev01:rddev 1618 /srv/web_data/workspace/frontend/RD-001/cases/telemetry-gateway.html
+770 dev01:rddev 188 /srv/web_data/workspace/frontend/RD-001/release.json
+770 dev01:rddev 1946 /srv/web_data/workspace/frontend/RD-001/index.html
+770 dev01:rddev 200 /srv/web_data/workspace/frontend/RD-001/js/main.js
+770 dev01:rddev 2784 /srv/web_data/workspace/frontend/RD-001/css/style.css
+770 dev01:rddev 660 /srv/web_data/workspace/frontend/RD-001/404.html
+
+### getfacl on RD-001 and a file
+# file: /srv/web_data/workspace/frontend/RD-001
+# owner: root
+# group: rddev
+# flags: -s-
+user::rwx
+group::r-x
+group:rdread:r-x
+group:rddev:rwx
+mask::rwx
+other::---
+default:user::rwx
+default:group::r-x
+default:group:rdread:r-x
+default:group:rddev:rwx
+default:mask::rwx
+default:other::---
+
+# file: /srv/web_data/workspace/frontend/RD-001/index.html
+# owner: dev01
+# group: rddev
+user::rwx
+user:dev01:rwx
+group::rwx
+group:rdread:r-x
+group:rddev:rwx
+mask::rwx
+other::---
+
+
+### share root
+drwxrws--- root:rddev /srv/web_data/workspace

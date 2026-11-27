@@ -1,0 +1,37 @@
+## Thu Nov 26 05:48:56 PM CST 2026 D2 expand +2G (lvextend+xfs_growfs)
+### lvextend
+  Size of logical volume vg_web/lv_web changed from 5.00 GiB (1280 extents) to 7.00 GiB (1792 extents).
+  Logical volume vg_web/lv_web successfully resized.
+### xfs_growfs
+meta-data=/dev/mapper/vg_web-lv_web isize=512    agcount=4, agsize=327680 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+data     =                       bsize=4096   blocks=1310720, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+data blocks changed from 1310720 to 1835008
+### df -hT (after)
+Filesystem                Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_web-lv_web xfs   7.0G  169M  6.8G   3% /srv/web_data
+### lvs (after)
+  LV     VG     Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_web vg_web -wi-ao---- 7.00g                                                    
+### lsblk
+NAME            SIZE TYPE FSTYPE      MOUNTPOINT
+loop0             8G loop LVM2_member 
+└─vg_web-lv_web   7G lvm  xfs         /srv/web_data
+sr0              19M rom  iso9660     
+vda              60G disk             
+└─vda1           60G part xfs         /
+### findmnt
+TARGET        SOURCE                    FSTYPE OPTIONS
+/srv/web_data /dev/mapper/vg_web-lv_web xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+### sample sha256 (after)
+f42de568ff0a16a9af59a30cdf018e360068012569818f19d2591efb66e13a3e  /srv/web_data/workspace/expand-check.txt
+### sample content
+RD-001 expand sample line
+version=1.0.0

@@ -1,0 +1,62 @@
+### running services
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service               loaded active running ACPI Event Daemon
+  atd.service                 loaded active running Deferred execution scheduler
+  BT-FirewallServices.service loaded active running Firewall and System Event Listener Service
+  bt.service                  loaded active running LSB: starts bt
+  chronyd.service             loaded active running NTP client/server
+  containerd.service          loaded active running containerd container runtime
+  crond.service               loaded active running Command Scheduler
+  dbus-broker.service         loaded active running D-Bus System Message Bus
+  docker.service              loaded active running Docker Application Container Engine
+  fail2ban.service            loaded active running Fail2Ban Service
+  firewalld.service           loaded active running firewalld - dynamic firewall daemon
+  NetworkManager.service      loaded active running Network Manager
+  polkit.service              loaded active running Authorization Manager
+  postfix.service             loaded active running Postfix Mail Transport Agent
+  rngd.service                loaded active running Hardware RNG Entropy Gatherer Daemon
+  rsyslog.service             loaded active running System Logging Service
+  serial-getty@ttyS0.service  loaded active running Serial Getty on ttyS0
+  site_total.service          loaded active running Site Total Service
+  sshd.service                loaded active running OpenSSH server daemon
+  systemd-journald.service    loaded active running Journal Service
+  systemd-logind.service      loaded active running User Login Management
+  systemd-udevd.service       loaded active running Rule-based Manager for Device Events and Files
+  tat_agent.service           loaded active running tat_agent
+  user@0.service              loaded active running User Manager for UID 0
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+24 loaded units listed.
+
+### unit files
+nginx.service                                 generated       -
+
+### web servers
+nginx: inactive
+
+apache2: inactive
+
+httpd: inactive
+
+
+### nginx -t
+nginx: the configuration file /www/server/nginx/conf/nginx.conf syntax is ok
+nginx: configuration file /www/server/nginx/conf/nginx.conf test is successful
+
+### bins
+nginx        /usr/bin/nginx
+httpd        (absent)
+samba        (absent)
+smbd         (absent)
+wg           (absent)
+wg-quick     (absent)
+firewall-cmd /usr/bin/firewall-cmd
+ufw          (absent)
+certbot      (absent)
+
+### pkgs
+firewalld-filesystem-1.2.6-4.oc9.noarch
+firewalld-1.2.6-4.oc9.noarch

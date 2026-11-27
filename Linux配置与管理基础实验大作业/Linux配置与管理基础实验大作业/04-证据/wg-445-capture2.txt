@@ -1,0 +1,28 @@
+dropped privs to tcpdump
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on wg0, link-type RAW (Raw IP), snapshot length 262144 bytes
+2026-11-27 08:15:24.459741 IP 10.23.10.1.57522 > 10.23.10.20.microsoft-ds: Flags [S], seq 2562352390, win 64860, options [mss 1380,sackOK,TS val 2695916978 ecr 0,nop,wscale 7], length 0
+2026-11-27 08:15:25.519354 IP 10.23.10.1.57522 > 10.23.10.20.microsoft-ds: Flags [S], seq 2562352390, win 64860, options [mss 1380,sackOK,TS val 2695918038 ecr 0,nop,wscale 7], length 0
+2026-11-27 08:15:26.543367 IP 10.23.10.1.57522 > 10.23.10.20.microsoft-ds: Flags [S], seq 2562352390, win 64860, options [mss 1380,sackOK,TS val 2695919062 ecr 0,nop,wscale 7], length 0
+2026-11-27 08:17:12.856504 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [S], seq 936819229, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:12.856566 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65489: Flags [S.], seq 3829252576, ack 936819230, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:12.887183 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:12.901084 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:12.901247 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65489: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:12.933236 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+2026-11-27 08:17:24.012919 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [S], seq 392898020, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:24.012979 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65494: Flags [S.], seq 2259310565, ack 392898021, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:24.041152 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:24.045909 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:24.045991 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65494: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:24.077395 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+2026-11-27 08:17:44.808892 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [S], seq 1903452536, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:44.808946 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65507: Flags [S.], seq 2865898352, ack 1903452537, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:44.837348 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:44.843533 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:44.843606 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65507: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:44.876413 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+
+21 packets captured
+21 packets received by filter
+0 packets dropped by kernel

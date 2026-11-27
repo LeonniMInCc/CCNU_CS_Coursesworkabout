@@ -1,0 +1,43 @@
+## Thu Nov 26 05:54:55 PM CST 2026 Samba role tests via wg0 (10.23.10.1)
+### dev01 upload frontend/RD-001/index.html
+putting file /tmp/tmp.ANW66Dxfv7/index.html as \frontend\RD-001\index.html (37.6 kb/s) (average 37.6 kb/s)
+  .                                   D        0  Thu Nov 26 17:54:56 2026
+  ..                                  D        0  Thu Nov 26 17:48:54 2026
+  index.html                          A       77  Thu Nov 26 17:54:56 2026
+
+		7274496 blocks of size 1024. 7101692 blocks available
+
+### dev01 mkdir nested + put
+putting file /tmp/tmp.ANW66Dxfv7/index.html as \frontend\RD-001\assets\app.html (75.2 kb/s) (average 75.2 kb/s)
+  .                                   D        0  Thu Nov 26 17:54:56 2026
+  ..                                  D        0  Thu Nov 26 17:54:56 2026
+  app.html                            A       77  Thu Nov 26 17:54:56 2026
+
+		7274496 blocks of size 1024. 7101660 blocks available
+
+### dev02 modify (put over existing) + delete test copy
+putting file /tmp/tmp.ANW66Dxfv7/index.html as \frontend\RD-001\assets\app.html (75.2 kb/s) (average 75.2 kb/s)
+  assets                              D        0  Thu Nov 26 17:54:56 2026
+
+		7274496 blocks of size 1024. 7101692 blocks available
+
+### reader01 read
+getting file \frontend\RD-001\index.html of size 77 as /tmp/rd_reader_read.html (770000.0 KiloBytes/sec) (average inf KiloBytes/sec)
+  .                                   D        0  Thu Nov 26 17:54:56 2026
+  ..                                  D        0  Thu Nov 26 17:48:54 2026
+  index.html                          A       77  Thu Nov 26 17:54:56 2026
+  assets                              D        0  Thu Nov 26 17:54:56 2026
+
+		7274496 blocks of size 1024. 7101692 blocks available
+reader downloaded:
+<!doctype html><title>RD-001 upload test</title><h1>RD-001 d
+
+### reader01 write should FAIL
+NT_STATUS_ACCESS_DENIED opening remote file \frontend\RD-001\reader_write.html
+
+### outsider01 connect should FAIL
+session setup failed: NT_STATUS_LOGON_FAILURE
+
+### anonymous/guest should FAIL
+Anonymous login successful
+tree connect failed: NT_STATUS_ACCESS_DENIED

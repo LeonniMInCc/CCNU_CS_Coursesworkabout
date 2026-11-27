@@ -1,0 +1,19 @@
+## Thu Nov 26 05:55:24 PM CST 2026 timers
+NEXT                            LEFT LAST                              PASSED UNIT                         ACTIVATES
+Thu 2026-11-26 18:00:23 CST 4min 58s Thu 2026-11-26 17:55:23 CST       1s ago rd-health.timer              rd-health.service
+Fri 2026-11-27 02:30:00 CST       8h -                                      - rd-backup.timer              rd-backup.service
+
+### enable state
+enabled
+enabled
+
+### health rerun (backup now exists)
+2026-11-26T17:55:24+08:00 OK mount /srv/web_data -> /dev/mapper/vg_web-lv_web xfs
+2026-11-26T17:55:24+08:00 disk 3% used, 6.8G avail, threshold 85%
+2026-11-26T17:55:24+08:00 OK service httpd active
+2026-11-26T17:55:24+08:00 OK service smb active
+2026-11-26T17:55:24+08:00 OK service wg-quick@wg0 active
+2026-11-26T17:55:24+08:00 OK http release version=1.0.0
+2026-11-26T17:55:24+08:00 backup latest=rd-backup-20261126_175519.tar.gz age=5s
+2026-11-26T17:55:24+08:00 RESULT warn=0 rc=0
+rc=0

@@ -1,0 +1,32 @@
+## Thu Nov 26 05:48:50 PM CST 2026 D2 create loop+lvm+xfs
+### pre df
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/vda1      xfs    60G   18G   43G  29% /
+### truncate 8G
+-rw-r--r-- 1 root root 8.0G Nov 26 17:48 /root/rd_delivery/lab-storage/rd-disk.img
+LOOP=/dev/loop0
+### pvcreate
+  Physical volume "/dev/loop0" successfully created.
+### vgcreate
+  Volume group "vg_web" successfully created
+### lvcreate 5G
+  Logical volume "lv_web" created.
+### mkfs.xfs
+meta-data=/dev/vg_web/lv_web     isize=512    agcount=4, agsize=327680 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+data     =                       bsize=4096   blocks=1310720, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+Discarding blocks...Done.
+### lsblk
+NAME            SIZE TYPE FSTYPE      MOUNTPOINT
+loop0             8G loop LVM2_member 
+└─vg_web-lv_web   5G lvm  xfs         
+sr0              19M rom  iso9660     
+vda              60G disk             
+└─vda1           60G part xfs         /

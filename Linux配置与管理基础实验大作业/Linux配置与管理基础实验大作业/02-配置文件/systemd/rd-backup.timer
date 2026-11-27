@@ -1,0 +1,11 @@
+[Unit]
+Description=RD course daily backup timer (02:30)
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=true
+AccuracySec=1min
+Unit=rd-backup.service
+
+[Install]
+WantedBy=timers.target

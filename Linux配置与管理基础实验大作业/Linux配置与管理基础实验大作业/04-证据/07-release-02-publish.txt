@@ -1,0 +1,31 @@
+## Thu Nov 26 05:55:42 PM CST 2026 RD-001 release (retry after removing preset 1.1.0)
+### current before
+releases/1.0.0
+### rd-release RD-001 1.1.0
+2026-11-26T17:55:42+08:00 candidate=/opt/rd-course/candidates/RD-001_1.1.0_20261126_175542 digest=438e494b2b407d8b4f0a1fdc067fe7148404e13ba1fa4a9a092805969ef42166 files=10
+2026-11-26T17:55:42+08:00 RELEASE OK release=RD-001 version=1.1.0 prev=releases/1.0.0 digest=438e494b2b407d8b4f0a1fdc067fe7148404e13ba1fa4a9a092805969ef42166
+rc=0
+
+### current after
+releases/1.1.0
+### release.json
+{  "version": "1.1.0",  "release_id": "RD-001",  "version_date": "2026-11-26",  "changes": "新增移动巡检端独立案例卡与详情页；首页页脚显示发布单 RD-001。"}
+### index RD-001 marker
+v1.1.0 · RD-001
+### new case page
+200
+### release log
+2026-11-26T17:55:42+08:00 release RD-001 1.1.0 digest=438e494b2b407d8b4f0a1fdc067fe7148404e13ba1fa4a9a092805969ef42166 prev=releases/1.0.0
+### candidate digest
+3253586c9fa0f25a399b44f920652833122e5f736fd77dce9bd6150b2acf205d  ./404.html
+c5be683373ab8e23546e1a27befaade480ed04cb1b9f5b11e75d0d25af4f2d3a  ./about.html
+8ee5b2616504b84d36d63dff797be9c4c3f4db2d4e9fbadd6c03f473364b9cdd  ./cases/mobile-inspection.html
+3d868ba149b97e688c59072ae940751a4b225d7c308842021d9dfa8ae7124b17  ./cases/telemetry-gateway.html
+e420ea9448ca799b24c94a85b29199407de2bcc2111752e9dff1ec91ae570e01  ./changelog.html
+f4ca0d314babc27837dc1dcebac8919bb8b507ec3266ce55bd236ac6a8a29419  ./css/style.css
+e575e139bbbe9f8f20a541179680d281dcce31fb8df9a706e26afe6ccee00477  ./index.html
+cce0c4756bfda5cf77967dd3f7b0bc3f6b62cce6de931d1c6f1ce482a86b66f6  ./js/main.js
+8bf5c021d3781ce35c459bacf486511b543ebb3b6def5165ed8cb341ab3f7b7e  ./release.json
+c72e54ae3db43fd596848a7cd9d580c3ae28f0bc2f338a9d31185e76ae9fdec9  ./SHA256SUMS
+3253586c9fa0f25a399b44f920652833122e5f736fd77dce9bd6150b2acf205d  ./404.html
+c5be683373ab8e23546e1a27befaade480ed04cb1b9f5b11e75d0d25af4f2d3a  ./about.html

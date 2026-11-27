@@ -1,0 +1,7 @@
+[Unit]
+Description=RD course health check
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/rd-course/scripts/rd-health.sh

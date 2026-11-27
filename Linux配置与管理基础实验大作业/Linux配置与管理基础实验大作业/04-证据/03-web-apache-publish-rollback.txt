@@ -1,0 +1,21 @@
+## Thu Nov 26 05:50:51 PM CST 2026 D1 publish/rollback smoke (symlink switch)
+### current before
+releases/1.0.0
+### index before version
+{  "version": "1.0.0",  "release_id": "RD-000",  "version_date": "2026-11-26",  "changes": "首个公开案例页上线：工业网关遥测案例；页脚显示版本号。"}
+### switch to 1.1.0
+releases/1.1.0
+### V2 release.json
+{  "version": "1.1.0",  "release_id": "RD-001",  "version_date": "2026-11-26",  "changes": "新增移动巡检端独立案例卡与详情页；首页页脚显示发布单 RD-001。"}
+### V2 index RD-001?
+v1.1.0 · RD-001
+### V2 mobile case code
+200
+### CSS code
+200
+### rollback to 1.0.0
+releases/1.0.0
+### V1 release.json after rollback
+{  "version": "1.0.0",  "release_id": "RD-000",  "version_date": "2026-11-26",  "changes": "首个公开案例页上线：工业网关遥测案例；页脚显示版本号。"}
+### V1 index version?
+v1.0.0

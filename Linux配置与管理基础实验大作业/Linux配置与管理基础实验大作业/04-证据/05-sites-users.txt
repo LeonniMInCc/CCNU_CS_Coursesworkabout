@@ -1,0 +1,33 @@
+### wwwroot
+total 8
+drwxr-xr-x  5 root root   61 Nov 15 23:04 .
+drwxr-xr-x  9 root root  166 Nov 13 16:09 ..
+drwxr-xr-x  5 www  www  4096 Oct  2 18:27 150_158_157_193
+drwxr-xr-x  2 root root    6 Jun 12 14:58 default
+drwxr-xr-x 11 www  www  4096 Nov 15 23:18 stackmint
+
+### vhost nginx
+total 40
+drw-------  5 root root 4096 Nov 15 23:17 .
+drw------- 10 root root  136 Sep 29 16:33 ..
+-rw-------  1 root root  119 Sep 29 16:33 0.default.conf
+-rw-------  1 root root  287 Jun 12 14:48 0.fastcgi_cache.conf
+-rw-------  1 root root 2051 Sep 29 15:10 0.site_total_log_format.conf
+-rw-------  1 root root   77 Jun 12 14:48 0.websocket.conf
+-rw-------  1 root root 2609 Sep 29 16:33 203.0.113.10.conf
+-rw-------  1 root root 2209 Nov 15 23:17 ai_stackmint.conf
+-rw-------  1 root root 2189 Nov 15 23:08 ai_stackmint.conf.bak.20261115_231743
+drw-------  4 root root   46 Nov 15 23:10 extension
+-rw-------  1 root root 1835 Nov 13 11:55 phpfpm_status.conf
+drw-------  2 root root    6 Jun 12 14:58 tcp
+-rw-------  1 root root  169 Sep 29 15:08 waf2monitor_data.conf
+drw-------  2 root root   56 Nov 15 23:07 well-known
+
+### users(uid>=1000)
+nobody:x:65534:65534:Kernel Overflow User:/:/usr/sbin/nologin
+www:x:1000:1000::/home/www:/sbin/nologin
+lighthouse:x:1001:1001::/home/lighthouse:/bin/bash
+mysql:x:1002:1002::/home/mysql:/sbin/nologin
+
+### docker ps
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES

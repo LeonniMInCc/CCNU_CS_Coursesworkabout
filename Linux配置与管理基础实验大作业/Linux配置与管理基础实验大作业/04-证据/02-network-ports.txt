@@ -1,0 +1,31 @@
+### ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.0.10/22 fe80::6c00:432b:8f77:62e4/64 
+docker0          DOWN           172.17.0.1/16 
+br-fabc3a82b562  DOWN           172.18.0.1/16 
+
+### ip route
+default via 10.0.0.1 dev eth0 proto dhcp src 10.0.0.10 metric 100 
+10.0.0.0/22 dev eth0 proto kernel scope link src 10.0.0.10 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-fabc3a82b562 proto kernel scope link src 172.18.0.1 linkdown 
+
+### ss -lntup
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                   
+udp   UNCONN 0      0          127.0.0.1:323        0.0.0.0:*    users:(("chronyd",pid=726,fd=5))                                                         
+udp   UNCONN 0      0              [::1]:323           [::]:*    users:(("chronyd",pid=726,fd=6))                                                         
+tcp   LISTEN 0      511          0.0.0.0:888        0.0.0.0:*    users:(("nginx",pid=1601801,fd=8),("nginx",pid=1601800,fd=8),("nginx",pid=44662,fd=8))   
+tcp   LISTEN 0      4096       127.0.0.1:39683      0.0.0.0:*    users:(("containerd",pid=803040,fd=7))                                                   
+tcp   LISTEN 0      100        127.0.0.1:25         0.0.0.0:*    users:(("master",pid=1507,fd=13))                                                        
+tcp   LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=1601801,fd=9),("nginx",pid=1601800,fd=9),("nginx",pid=44662,fd=9))   
+tcp   LISTEN 0      1024         0.0.0.0:12363      0.0.0.0:*    users:(("dht_node",pid=1540015,fd=9))                                                    
+tcp   LISTEN 0      128          0.0.0.0:5246       0.0.0.0:*    users:(("sshd",pid=1525452,fd=3))                                                        
+tcp   LISTEN 0      1024       127.0.0.1:19883      0.0.0.0:*    users:(("dht_node",pid=1540015,fd=11))                                                   
+tcp   LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=1601801,fd=22),("nginx",pid=1601800,fd=22),("nginx",pid=44662,fd=22))
+tcp   LISTEN 0      100                *:10118            *:*    users:(("BT-Panel",pid=1895412,fd=6))                                                    
+tcp   LISTEN 0      128             [::]:5246          [::]:*    users:(("sshd",pid=1525452,fd=4))                                                        
+tcp   LISTEN 0      100            [::1]:25            [::]:*    users:(("master",pid=1507,fd=14))                                                        
+tcp   LISTEN 0      150                *:3306             *:*    users:(("mysqld",pid=50390,fd=32))                                                       
+
+### sshd port
+Port 5246

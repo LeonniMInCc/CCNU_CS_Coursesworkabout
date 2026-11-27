@@ -1,0 +1,27 @@
+## Thu Nov 26 05:48:54 PM CST 2026 D2 mount + before-expansion
+### UUID
+5464803b-a10c-4bed-a1ad-3a6e0f4a05c4
+### fstab tail
+UUID=5464803b-a10c-4bed-a1ad-3a6e0f4a05c4 /srv/web_data xfs defaults,nofail 0 0
+### findmnt
+TARGET        SOURCE                    FSTYPE OPTIONS
+/srv/web_data /dev/mapper/vg_web-lv_web xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+### df -hT
+Filesystem                Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_web-lv_web xfs   5.0G  130M  4.9G   3% /srv/web_data
+### lvs
+  LV     VG     Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_web vg_web -wi-ao---- 5.00g                                                    
+### sample sha256 (before)
+f42de568ff0a16a9af59a30cdf018e360068012569818f19d2591efb66e13a3e  /srv/web_data/workspace/expand-check.txt
+### sample content
+RD-001 expand sample line
+version=1.0.0
+### dirs
+/srv/web_data
+/srv/web_data/html
+/srv/web_data/site
+/srv/web_data/site/releases
+/srv/web_data/workspace
+/srv/web_data/workspace/frontend
+/srv/web_data/workspace/permissions-test

@@ -1,0 +1,412 @@
+dropped privs to tcpdump
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on wg0, link-type RAW (Raw IP), snapshot length 262144 bytes
+2026-11-27 08:17:12.856501 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [S], seq 936819229, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:12.856566 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65489: Flags [S.], seq 3829252576, ack 936819230, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:12.887180 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:12.901080 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:12.901246 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65489: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:12.933232 IP 10.23.10.20.65489 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+2026-11-27 08:17:22.987670 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:24.012915 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [S], seq 392898020, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:24.012979 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65494: Flags [S.], seq 2259310565, ack 392898021, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:24.041150 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:24.045908 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:24.045990 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65494: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:24.077391 IP 10.23.10.20.65494 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+2026-11-27 08:17:24.504841 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:26.007429 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:27.523183 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:29.026826 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:30.534809 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:44.808889 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [S], seq 1903452536, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:17:44.808945 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65507: Flags [S.], seq 2865898352, ack 1903452537, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:17:44.837346 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:17:44.843530 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [F.], seq 1, ack 1, win 6145, length 0
+2026-11-27 08:17:44.843605 IP 10.23.10.1.microsoft-ds > 10.23.10.20.65507: Flags [F.], seq 1, ack 2, win 507, length 0
+2026-11-27 08:17:44.876410 IP 10.23.10.20.65507 > 10.23.10.1.microsoft-ds: Flags [.], ack 2, win 6145, length 0
+2026-11-27 08:17:45.649440 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:47.163322 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:48.676600 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:50.199337 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:51.703938 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:17:53.208393 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 86
+2026-11-27 08:22:05.230466 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [S], seq 3634045803, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:05.230529 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49288: Flags [S.], seq 3107017909, ack 3634045804, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:05.261653 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:05.261655 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:74, ack 1, win 6145, length 73
+2026-11-27 08:22:05.261727 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49288: Flags [.], ack 74, win 507, length 0
+2026-11-27 08:22:05.267661 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49288: Flags [P.], seq 1:207, ack 74, win 507, length 206
+2026-11-27 08:22:05.299036 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [P.], seq 74:306, ack 207, win 6144, length 232
+2026-11-27 08:22:05.300799 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49288: Flags [P.], seq 207:479, ack 306, win 506, length 272
+2026-11-27 08:22:05.329074 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [P.], seq 306:472, ack 479, win 6143, length 166
+2026-11-27 08:22:05.329367 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49288: Flags [P.], seq 479:828, ack 472, win 505, length 349
+2026-11-27 08:22:05.361784 IP 10.23.10.20.49288 > 10.23.10.1.microsoft-ds: Flags [R.], seq 472, ack 828, win 0, length 0
+2026-11-27 08:22:05.366981 IP 10.23.10.20.49289 > 10.23.10.1.microsoft-ds: Flags [S], seq 890000177, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:05.367039 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49289: Flags [S.], seq 3970260003, ack 890000178, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:05.395812 IP 10.23.10.20.49289 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:05.396080 IP 10.23.10.20.49289 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:05.396100 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49289: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:05.399769 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49289: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:05.427425 IP 10.23.10.20.49289 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:05.427780 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49289: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:05.457536 IP 10.23.10.20.49289 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:05.459023 IP 10.23.10.20.49290 > 10.23.10.1.microsoft-ds: Flags [S], seq 1293152154, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:05.459070 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49290: Flags [S.], seq 3677967063, ack 1293152155, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:05.486788 IP 10.23.10.20.49290 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:05.486965 IP 10.23.10.20.49290 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:05.486984 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49290: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:05.490743 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49290: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:05.518704 IP 10.23.10.20.49290 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:05.519053 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49290: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:05.580045 IP 10.23.10.20.49290 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:06.041495 IP 10.23.10.20.49293 > 10.23.10.1.microsoft-ds: Flags [S], seq 587936941, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:06.041551 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49293: Flags [S.], seq 1407534105, ack 587936942, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:06.068668 IP 10.23.10.20.49293 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:06.068670 IP 10.23.10.20.49293 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:06.068715 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49293: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:06.072689 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49293: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:06.099721 IP 10.23.10.20.49293 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:06.100209 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49293: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:06.131468 IP 10.23.10.20.49293 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:06.134360 IP 10.23.10.20.49294 > 10.23.10.1.microsoft-ds: Flags [S], seq 4245842519, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:06.134411 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49294: Flags [S.], seq 4074006476, ack 4245842520, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:06.162527 IP 10.23.10.20.49294 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:06.162529 IP 10.23.10.20.49294 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:06.162582 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49294: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:06.166405 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49294: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:06.194488 IP 10.23.10.20.49294 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:06.194904 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49294: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:06.226219 IP 10.23.10.20.49294 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:06.229600 IP 10.23.10.20.49295 > 10.23.10.1.microsoft-ds: Flags [S], seq 1998196210, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:06.229659 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49295: Flags [S.], seq 3762040099, ack 1998196211, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:06.255970 IP 10.23.10.20.49295 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:06.256364 IP 10.23.10.20.49295 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:06.256383 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49295: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:06.259791 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49295: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:06.289976 IP 10.23.10.20.49295 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:06.290483 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49295: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:06.340206 IP 10.23.10.20.49295 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:06.341743 IP 10.23.10.20.49296 > 10.23.10.1.microsoft-ds: Flags [S], seq 3340105724, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:06.341805 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49296: Flags [S.], seq 3985775770, ack 3340105725, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:06.370351 IP 10.23.10.20.49296 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:06.371790 IP 10.23.10.20.49296 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:06.371808 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49296: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:06.374963 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49296: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:06.402339 IP 10.23.10.20.49296 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:06.402781 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49296: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:06.431553 IP 10.23.10.20.49296 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:06.529114 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 60
+2026-11-27 08:22:07.533643 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 60
+2026-11-27 08:22:09.547906 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 60
+2026-11-27 08:22:13.552753 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 60
+2026-11-27 08:22:21.561561 IP 10.23.10.1 > 10.23.10.20: ICMP host 10.23.10.1 unreachable - admin prohibited filter, length 60
+2026-11-27 08:22:27.571428 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [S], seq 2437227362, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:27.571488 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49313: Flags [S.], seq 2741659233, ack 2437227363, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:27.597999 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:27.598000 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:74, ack 1, win 6145, length 73
+2026-11-27 08:22:27.598044 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49313: Flags [.], ack 74, win 507, length 0
+2026-11-27 08:22:27.601972 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49313: Flags [P.], seq 1:207, ack 74, win 507, length 206
+2026-11-27 08:22:27.628164 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [P.], seq 74:306, ack 207, win 6144, length 232
+2026-11-27 08:22:27.628600 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49313: Flags [P.], seq 207:479, ack 306, win 506, length 272
+2026-11-27 08:22:27.657026 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [P.], seq 306:472, ack 479, win 6143, length 166
+2026-11-27 08:22:27.657319 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49313: Flags [P.], seq 479:828, ack 472, win 505, length 349
+2026-11-27 08:22:27.688141 IP 10.23.10.20.49313 > 10.23.10.1.microsoft-ds: Flags [R.], seq 472, ack 828, win 0, length 0
+2026-11-27 08:22:27.690211 IP 10.23.10.20.49314 > 10.23.10.1.microsoft-ds: Flags [S], seq 2905773079, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:27.690262 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49314: Flags [S.], seq 1329294693, ack 2905773080, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:27.717948 IP 10.23.10.20.49314 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:27.719811 IP 10.23.10.20.49314 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:27.719831 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49314: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:27.721645 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49314: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:27.755971 IP 10.23.10.20.49314 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:27.756295 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49314: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:27.787478 IP 10.23.10.20.49314 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:27.790286 IP 10.23.10.20.49315 > 10.23.10.1.microsoft-ds: Flags [S], seq 4082506323, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:27.790343 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49315: Flags [S.], seq 2732170198, ack 4082506324, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:27.816541 IP 10.23.10.20.49315 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:27.817890 IP 10.23.10.20.49315 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:27.817906 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49315: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:27.820218 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49315: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:27.846859 IP 10.23.10.20.49315 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:27.847163 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49315: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:27.877929 IP 10.23.10.20.49315 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:27.900601 IP 10.23.10.20.49316 > 10.23.10.1.microsoft-ds: Flags [S], seq 166372148, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:27.900661 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49316: Flags [S.], seq 1386271463, ack 166372149, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:27.939760 IP 10.23.10.20.49316 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:27.941319 IP 10.23.10.20.49316 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:27.941341 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49316: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:27.943840 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49316: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:27.975376 IP 10.23.10.20.49316 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:27.975677 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49316: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.004720 IP 10.23.10.20.49316 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.007350 IP 10.23.10.20.49317 > 10.23.10.1.microsoft-ds: Flags [S], seq 1697837142, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.007395 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49317: Flags [S.], seq 2894067914, ack 1697837143, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.034293 IP 10.23.10.20.49317 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.034541 IP 10.23.10.20.49317 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.034557 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49317: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.038477 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49317: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.067883 IP 10.23.10.20.49317 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.068407 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49317: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.097627 IP 10.23.10.20.49317 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.103420 IP 10.23.10.20.49318 > 10.23.10.1.microsoft-ds: Flags [S], seq 1141624242, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.103475 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49318: Flags [S.], seq 2821350674, ack 1141624243, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.132453 IP 10.23.10.20.49318 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.133794 IP 10.23.10.20.49318 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.133811 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49318: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.136156 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49318: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.165766 IP 10.23.10.20.49318 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.166029 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49318: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.195012 IP 10.23.10.20.49318 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.197371 IP 10.23.10.20.49319 > 10.23.10.1.microsoft-ds: Flags [S], seq 1957130533, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.197416 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49319: Flags [S.], seq 1439939674, ack 1957130534, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.224674 IP 10.23.10.20.49319 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.226135 IP 10.23.10.20.49319 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.226159 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49319: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.228606 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49319: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.256068 IP 10.23.10.20.49319 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.256389 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49319: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.286128 IP 10.23.10.20.49319 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.288418 IP 10.23.10.20.49320 > 10.23.10.1.microsoft-ds: Flags [S], seq 4052392705, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.288477 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49320: Flags [S.], seq 2298881457, ack 4052392706, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.315445 IP 10.23.10.20.49320 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.316909 IP 10.23.10.20.49320 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.316928 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49320: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.319322 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49320: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.346477 IP 10.23.10.20.49320 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.346758 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49320: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.377925 IP 10.23.10.20.49320 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.383015 IP 10.23.10.20.49321 > 10.23.10.1.microsoft-ds: Flags [S], seq 3532171414, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.383060 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49321: Flags [S.], seq 1074602899, ack 3532171415, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.409976 IP 10.23.10.20.49321 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.409977 IP 10.23.10.20.49321 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.410016 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49321: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.413722 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49321: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.441187 IP 10.23.10.20.49321 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.441457 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49321: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.470315 IP 10.23.10.20.49321 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.473623 IP 10.23.10.20.49322 > 10.23.10.1.microsoft-ds: Flags [S], seq 2441073073, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.473667 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49322: Flags [S.], seq 1102726170, ack 2441073074, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.505620 IP 10.23.10.20.49322 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.505621 IP 10.23.10.20.49322 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.505663 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49322: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.509224 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49322: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.537197 IP 10.23.10.20.49322 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.537483 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49322: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.566257 IP 10.23.10.20.49322 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.568509 IP 10.23.10.20.49323 > 10.23.10.1.microsoft-ds: Flags [S], seq 3847476229, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.568554 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49323: Flags [S.], seq 595651449, ack 3847476230, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.596084 IP 10.23.10.20.49323 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.596086 IP 10.23.10.20.49323 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.596130 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49323: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.599713 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49323: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.626736 IP 10.23.10.20.49323 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.627187 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49323: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.657974 IP 10.23.10.20.49323 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.661057 IP 10.23.10.20.49324 > 10.23.10.1.microsoft-ds: Flags [S], seq 1662508197, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.661111 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49324: Flags [S.], seq 4081354743, ack 1662508198, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.687714 IP 10.23.10.20.49324 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.689338 IP 10.23.10.20.49324 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.689353 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49324: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.691243 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49324: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.718397 IP 10.23.10.20.49324 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.718690 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49324: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.748614 IP 10.23.10.20.49324 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.751637 IP 10.23.10.20.49325 > 10.23.10.1.microsoft-ds: Flags [S], seq 912864748, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.751681 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49325: Flags [S.], seq 1596660841, ack 912864749, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.778172 IP 10.23.10.20.49325 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.779456 IP 10.23.10.20.49325 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.779474 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49325: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.781730 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49325: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.810236 IP 10.23.10.20.49325 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.810575 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49325: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.839271 IP 10.23.10.20.49325 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.841987 IP 10.23.10.20.49326 > 10.23.10.1.microsoft-ds: Flags [S], seq 995420943, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.842033 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49326: Flags [S.], seq 1465528758, ack 995420944, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.884947 IP 10.23.10.20.49326 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.884948 IP 10.23.10.20.49326 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.885004 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49326: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.888843 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49326: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:28.920489 IP 10.23.10.20.49326 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:28.920842 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49326: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:28.948767 IP 10.23.10.20.49326 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:28.950349 IP 10.23.10.20.49327 > 10.23.10.1.microsoft-ds: Flags [S], seq 1954558811, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:28.950403 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49327: Flags [S.], seq 1313121491, ack 1954558812, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:28.993320 IP 10.23.10.20.49327 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:28.993322 IP 10.23.10.20.49327 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:28.993369 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49327: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:28.997133 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49327: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:29.028961 IP 10.23.10.20.49327 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:29.029361 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49327: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:29.058838 IP 10.23.10.20.49327 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:29.061858 IP 10.23.10.20.49328 > 10.23.10.1.microsoft-ds: Flags [S], seq 4056009474, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:29.061914 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49328: Flags [S.], seq 2252316700, ack 4056009475, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:29.088707 IP 10.23.10.20.49328 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:29.090422 IP 10.23.10.20.49328 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:29.090454 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49328: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:29.093372 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49328: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:29.127464 IP 10.23.10.20.49328 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:29.127861 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49328: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:29.162736 IP 10.23.10.20.49328 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:29.166268 IP 10.23.10.20.49329 > 10.23.10.1.microsoft-ds: Flags [S], seq 2492733257, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:29.166357 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49329: Flags [S.], seq 1162762126, ack 2492733258, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:29.195865 IP 10.23.10.20.49329 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:29.195867 IP 10.23.10.20.49329 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:29.195925 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49329: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:29.199767 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49329: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:29.228552 IP 10.23.10.20.49329 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:29.229058 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49329: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:29.263037 IP 10.23.10.20.49329 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:29.264892 IP 10.23.10.20.49330 > 10.23.10.1.microsoft-ds: Flags [S], seq 492540101, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:29.264941 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49330: Flags [S.], seq 2653092548, ack 492540102, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:29.291770 IP 10.23.10.20.49330 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:29.291771 IP 10.23.10.20.49330 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:29.291826 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49330: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:29.295575 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49330: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:29.322944 IP 10.23.10.20.49330 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:29.323276 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49330: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:29.352391 IP 10.23.10.20.49330 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:22:29.354115 IP 10.23.10.20.49331 > 10.23.10.1.microsoft-ds: Flags [S], seq 2434188076, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:22:29.354172 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49331: Flags [S.], seq 82789300, ack 2434188077, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:22:29.382952 IP 10.23.10.20.49331 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:22:29.382953 IP 10.23.10.20.49331 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:22:29.383002 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49331: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:22:29.386733 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49331: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:22:29.419083 IP 10.23.10.20.49331 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:22:29.419461 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49331: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:22:29.448622 IP 10.23.10.20.49331 > 10.23.10.1.microsoft-ds: Flags [R.], seq 415, ack 622, win 0, length 0
+2026-11-27 08:27:53.805011 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [S], seq 3245271152, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:27:53.805072 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [S.], seq 1224277393, ack 3245271153, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:27:53.834328 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:27:53.834329 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:74, ack 1, win 6145, length 73
+2026-11-27 08:27:53.834379 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [.], ack 74, win 507, length 0
+2026-11-27 08:27:53.838224 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [P.], seq 1:207, ack 74, win 507, length 206
+2026-11-27 08:27:53.864797 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [P.], seq 74:306, ack 207, win 6144, length 232
+2026-11-27 08:27:53.865206 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [P.], seq 207:479, ack 306, win 506, length 272
+2026-11-27 08:27:53.909467 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [P.], seq 306:472, ack 479, win 6143, length 166
+2026-11-27 08:27:53.909783 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [P.], seq 479:828, ack 472, win 505, length 349
+2026-11-27 08:27:53.936828 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [P.], seq 472:1099, ack 828, win 6142, length 627
+2026-11-27 08:27:53.939883 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49936: Flags [P.], seq 828:905, ack 1099, win 501, length 77
+2026-11-27 08:27:53.967699 IP 10.23.10.20.49936 > 10.23.10.1.microsoft-ds: Flags [R.], seq 1099, ack 905, win 0, length 0
+2026-11-27 08:27:57.666255 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [S], seq 3929738841, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:27:57.666323 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49940: Flags [S.], seq 3751520685, ack 3929738842, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:27:57.695092 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:27:57.696612 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:27:57.696627 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49940: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:27:57.699019 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49940: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:27:57.726545 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:27:57.726881 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49940: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:27:57.756709 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [P.], seq 415:1042, ack 622, win 6142, length 627
+2026-11-27 08:27:57.757590 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49940: Flags [P.], seq 622:699, ack 1042, win 500, length 77
+2026-11-27 08:27:57.786094 IP 10.23.10.20.49940 > 10.23.10.1.microsoft-ds: Flags [R.], seq 1042, ack 699, win 0, length 0
+2026-11-27 08:27:57.787437 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [S], seq 1380795045, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:27:57.787475 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49941: Flags [S.], seq 3415671469, ack 1380795046, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:27:57.817411 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:27:57.817448 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:27:57.817458 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49941: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:27:57.821009 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49941: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:27:57.848878 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:27:57.849175 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49941: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:27:57.877636 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [P.], seq 415:1042, ack 622, win 6142, length 627
+2026-11-27 08:27:57.878550 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49941: Flags [P.], seq 622:699, ack 1042, win 500, length 77
+2026-11-27 08:27:57.910286 IP 10.23.10.20.49941 > 10.23.10.1.microsoft-ds: Flags [R.], seq 1042, ack 699, win 0, length 0
+2026-11-27 08:28:01.302682 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [S], seq 1598027142, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:28:01.302739 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49942: Flags [S.], seq 3626579999, ack 1598027143, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:28:01.330512 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:28:01.330809 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:28:01.330829 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49942: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:28:01.334687 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49942: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:28:01.362266 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:28:01.362696 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49942: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:28:01.389620 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [P.], seq 415:1042, ack 622, win 6142, length 627
+2026-11-27 08:28:01.390549 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49942: Flags [P.], seq 622:699, ack 1042, win 500, length 77
+2026-11-27 08:28:01.417545 IP 10.23.10.20.49942 > 10.23.10.1.microsoft-ds: Flags [R.], seq 1042, ack 699, win 0, length 0
+2026-11-27 08:28:01.419133 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [S], seq 1564546265, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:28:01.419179 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49943: Flags [S.], seq 1423671023, ack 1564546266, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:28:01.446975 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:28:01.447019 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:249, ack 1, win 6145, length 248
+2026-11-27 08:28:01.447033 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49943: Flags [.], ack 249, win 505, length 0
+2026-11-27 08:28:01.450698 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49943: Flags [P.], seq 1:273, ack 249, win 505, length 272
+2026-11-27 08:28:01.477941 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [P.], seq 249:415, ack 273, win 6144, length 166
+2026-11-27 08:28:01.478327 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49943: Flags [P.], seq 273:622, ack 415, win 504, length 349
+2026-11-27 08:28:01.505331 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [P.], seq 415:1042, ack 622, win 6142, length 627
+2026-11-27 08:28:01.506339 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49943: Flags [P.], seq 622:699, ack 1042, win 500, length 77
+2026-11-27 08:28:01.533161 IP 10.23.10.20.49943 > 10.23.10.1.microsoft-ds: Flags [R.], seq 1042, ack 699, win 0, length 0
+2026-11-27 08:28:22.701939 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [S], seq 3968283657, win 64860, options [mss 1380,nop,wscale 8,nop,nop,sackOK], length 0
+2026-11-27 08:28:22.701997 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [S.], seq 191429364, ack 3968283658, win 64860, options [mss 1380,nop,nop,sackOK,nop,wscale 7], length 0
+2026-11-27 08:28:22.729051 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 1, win 6145, length 0
+2026-11-27 08:28:22.729051 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1:74, ack 1, win 6145, length 73
+2026-11-27 08:28:22.729098 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 74, win 507, length 0
+2026-11-27 08:28:22.733206 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1:207, ack 74, win 507, length 206
+2026-11-27 08:28:22.762098 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 74:306, ack 207, win 6144, length 232
+2026-11-27 08:28:22.762526 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 207:479, ack 306, win 506, length 272
+2026-11-27 08:28:22.790336 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 306:472, ack 479, win 6143, length 166
+2026-11-27 08:28:22.790594 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 479:828, ack 472, win 505, length 349
+2026-11-27 08:28:22.817371 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 472:1099, ack 828, win 6142, length 627
+2026-11-27 08:28:22.821204 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 828:933, ack 1099, win 501, length 105
+2026-11-27 08:28:22.877697 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1099:1209, ack 933, win 6141, length 110
+2026-11-27 08:28:22.878567 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 933:1017, ack 1209, win 501, length 84
+2026-11-27 08:28:22.928116 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1209:1333, ack 1017, win 6141, length 124
+2026-11-27 08:28:22.928117 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1333:1501, ack 1017, win 6141, length 168
+2026-11-27 08:28:22.928565 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1017:1589, ack 1501, win 499, length 572
+2026-11-27 08:28:22.928671 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1589:1666, ack 1501, win 499, length 77
+2026-11-27 08:28:22.957477 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 1666, win 6145, length 0
+2026-11-27 08:28:22.970161 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1501:1619, ack 1666, win 6145, length 118
+2026-11-27 08:28:22.970865 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1666:1750, ack 1619, win 499, length 84
+2026-11-27 08:28:23.096047 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1619:1787, ack 1750, win 6144, length 168
+2026-11-27 08:28:23.096244 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1750:1827, ack 1787, win 498, length 77
+2026-11-27 08:28:23.127542 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1787:1967, ack 1827, win 6144, length 180
+2026-11-27 08:28:23.128548 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 1827:2071, ack 1967, win 497, length 244
+2026-11-27 08:28:23.159840 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 1967:2103, ack 2071, win 6143, length 136
+2026-11-27 08:28:23.202338 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 2103, win 496, length 0
+2026-11-27 08:28:23.336156 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2071:2227, ack 2103, win 496, length 156
+2026-11-27 08:28:23.417762 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2103:2211, ack 2227, win 6143, length 108
+2026-11-27 08:28:23.417780 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 2211, win 496, length 0
+2026-11-27 08:28:23.417871 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2227:2327, ack 2211, win 496, length 100
+2026-11-27 08:28:23.444762 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2211:2487, ack 2327, win 6142, length 276
+2026-11-27 08:28:23.444901 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2327:2411, ack 2487, win 494, length 84
+2026-11-27 08:28:23.476812 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2487:2604, ack 2411, win 6142, length 117
+2026-11-27 08:28:23.479337 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2411:2488, ack 2604, win 494, length 77
+2026-11-27 08:28:23.549531 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 2488, win 6142, length 0
+2026-11-27 08:28:23.735697 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2488:2688, ack 2604, win 494, length 200
+2026-11-27 08:28:23.826130 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2604:2828, ack 2688, win 6141, length 224
+2026-11-27 08:28:23.826523 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2688:2916, ack 2828, win 493, length 228
+2026-11-27 08:28:23.854942 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2828:2920, ack 2916, win 6140, length 92
+2026-11-27 08:28:23.855032 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 2916:3044, ack 2920, win 493, length 128
+2026-11-27 08:28:23.926109 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 3044, win 6139, length 0
+2026-11-27 08:28:25.137058 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 2920:3232, ack 3044, win 6139, length 312
+2026-11-27 08:28:25.137983 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 3044:3288, ack 3232, win 491, length 244
+2026-11-27 08:28:25.138821 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 3232:3560, ack 3044, win 6139, length 328
+2026-11-27 08:28:25.138962 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 3288:3365, ack 3560, win 489, length 77
+2026-11-27 08:28:25.167439 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 3365, win 6145, length 0
+2026-11-27 08:28:25.167595 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 3560:3652, ack 3365, win 6145, length 92
+2026-11-27 08:28:25.167701 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 3365:3493, ack 3652, win 489, length 128
+2026-11-27 08:28:25.194997 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 3652:4010, ack 3493, win 6144, length 358
+2026-11-27 08:28:25.195880 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 3493:4449, ack 4010, win 487, length 956
+2026-11-27 08:28:25.223050 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 4010:4262, ack 4449, win 6141, length 252
+2026-11-27 08:28:25.224197 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4449:4637, ack 4262, win 486, length 188
+2026-11-27 08:28:25.224343 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 4262:4354, ack 4449, win 6141, length 92
+2026-11-27 08:28:25.224443 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4637:4765, ack 4354, win 486, length 128
+2026-11-27 08:28:25.225540 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4765:4842, ack 4354, win 486, length 77
+2026-11-27 08:28:25.252150 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 4765, win 6145, length 0
+2026-11-27 08:28:25.252393 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 4354:4454, ack 4765, win 6145, length 100
+2026-11-27 08:28:25.253604 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4842:4919, ack 4454, win 486, length 77
+2026-11-27 08:28:25.280506 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 4919, win 6144, length 0
+2026-11-27 08:28:38.865822 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 4454:4526, ack 4919, win 6144, length 72
+2026-11-27 08:28:38.866069 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4919:4991, ack 4526, win 486, length 72
+2026-11-27 08:28:38.942225 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 4991, win 6144, length 0
+2026-11-27 08:29:08.907407 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], seq 4525:4526, ack 4991, win 6144, length 1
+2026-11-27 08:29:08.907462 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 4526, win 486, options [nop,nop,sack 1 {4525:4526}], length 0
+2026-11-27 08:29:38.944549 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], seq 4525:4526, ack 4991, win 6144, length 1
+2026-11-27 08:29:38.944602 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 4526, win 486, options [nop,nop,sack 1 {4525:4526}], length 0
+2026-11-27 08:29:39.507195 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [P.], seq 4526:4650, ack 4991, win 6144, length 124
+2026-11-27 08:29:39.507245 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 4650, win 486, length 0
+2026-11-27 08:29:39.507651 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [P.], seq 4991:5563, ack 4650, win 486, length 572
+2026-11-27 08:29:39.581839 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], ack 5563, win 6142, length 0
+2026-11-27 08:30:09.548444 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], seq 4649:4650, ack 5563, win 6142, length 1
+2026-11-27 08:30:09.548474 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 4650, win 486, options [nop,nop,sack 1 {4649:4650}], length 0
+2026-11-27 08:30:39.588969 IP 10.23.10.20.49962 > 10.23.10.1.microsoft-ds: Flags [.], seq 4649:4650, ack 5563, win 6142, length 1
+2026-11-27 08:30:39.589021 IP 10.23.10.1.microsoft-ds > 10.23.10.20.49962: Flags [.], ack 4650, win 486, options [nop,nop,sack 1 {4649:4650}], length 0
+
+405 packets captured
+405 packets received by filter
+0 packets dropped by kernel

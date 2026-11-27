@@ -1,0 +1,15 @@
+[Unit]
+Description=Apache HTTP Server (RD course, loopback 8080)
+After=network.target remote-fs.target nss-lookup.target
+RequiresMountsFor=/srv/web_data
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/httpd -DFOREGROUND
+ExecReload=/usr/sbin/httpd -k graceful
+ExecStop=/bin/kill -WINCH $MAINPID
+KillSignal=SIGCONT
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

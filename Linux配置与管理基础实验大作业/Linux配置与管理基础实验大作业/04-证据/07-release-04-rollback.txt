@@ -1,0 +1,18 @@
+## Thu Nov 26 05:55:47 PM CST 2026 rollback to 1.0.0
+### before
+releases/1.1.0
+### rd-rollback 1.0.0
+2026-11-26T17:55:47+08:00 ROLLBACK OK 1.1.0 -> 1.0.0
+rc=0
+
+### after
+releases/1.0.0
+### release.json
+{  "version": "1.0.0",  "release_id": "RD-000",  "version_date": "2026-11-26",  "changes": "首个公开案例页上线：工业网关遥测案例；页脚显示版本号。"}
+### index version
+v1.0.0
+### mobile case now 404
+404
+### release log
+2026-11-26T17:55:42+08:00 release RD-001 1.1.0 digest=438e494b2b407d8b4f0a1fdc067fe7148404e13ba1fa4a9a092805969ef42166 prev=releases/1.0.0
+2026-11-26T17:55:47+08:00 rollback 1.1.0 -> 1.0.0

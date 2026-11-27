@@ -1,0 +1,11 @@
+[Unit]
+Description=RD course health check timer (every 5 min)
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=30s
+Unit=rd-health.service
+
+[Install]
+WantedBy=timers.target

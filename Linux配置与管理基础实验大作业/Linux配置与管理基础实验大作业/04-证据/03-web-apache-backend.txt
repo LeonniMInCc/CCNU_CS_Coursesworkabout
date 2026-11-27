@@ -1,0 +1,51 @@
+## Thu Nov 26 05:51:20 PM CST 2026 D1 apache backend evidence
+### httpd version
+Server version: Apache/2.4.69 (OpenCloudOS)
+Server built:   Oct  8 2026 16:51:46
+### configtest
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using ::1. Set the 'ServerName' directive globally to suppress this message
+Syntax OK
+### vhost conf
+# 星桥研发课程站 · Apache 回环后端默认虚拟主机
+# 仅绑定 127.0.0.1:8080，公网/域名入口由宝塔 nginx 反代负责。
+<VirtualHost 127.0.0.1:8080>
+    ServerName rd-course.local
+    DocumentRoot "/srv/web_data/html"
+
+    <Directory "/srv/web_data">
+        Options +FollowSymLinks -Indexes -ExecCGI
+        AllowOverride None
+        Require all granted
+    </Directory>
+
+    <IfModule mime_module>
+        AddType application/json .json
+    </IfModule>
+
+    <FilesMatch "\.(cgi|pl|py|sh|bak|sql|env)$">
+        Require all denied
+    </FilesMatch>
+
+    ErrorDocument 404 /404.html
+    ErrorLog /var/log/httpd/rd-course-error.log
+    CustomLog /var/log/httpd/rd-course-access.log combined
+</VirtualHost>
+### Listen line
+47:Listen 127.0.0.1:8080
+### service
+active
+enabled
+### listen 8080
+LISTEN 0      511        127.0.0.1:8080       0.0.0.0:*    users:(("httpd",pid=2115514,fd=3),("httpd",pid=2115502,fd=3),("httpd",pid=2115492,fd=3),("httpd",pid=2115489,fd=3))
+### nginx still on 80
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=1601801,fd=9),("nginx",pid=1601800,fd=9),("nginx",pid=44662,fd=9))                             
+LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=1601801,fd=22),("nginx",pid=1601800,fd=22),("nginx",pid=44662,fd=22))                          
+### existing site 203.0.113.10
+curl: (28) Operation timed out after 5001 milliseconds with 0 bytes received
+http_code=000
+### existing site ccnu-cybersec.cloud (proxy to :3000)
+http_code=502
+### course index 200
+http_code=200
+### course release.json
+{  "version": "1.0.0",  "release_id": "RD-000",  "version_date": "2026-11-26",  "changes": "首个公开案例页上线：工业网关遥测案例；页脚显示版本号。"}

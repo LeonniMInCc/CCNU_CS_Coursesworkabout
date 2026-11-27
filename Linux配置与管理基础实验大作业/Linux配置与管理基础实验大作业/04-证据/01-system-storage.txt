@@ -1,0 +1,83 @@
+### id
+uid=0(root) gid=0(root) groups=0(root)
+
+### os-release
+NAME="OpenCloudOS"
+VERSION="9.6"
+ID="opencloudos"
+ID_LIKE="opencloudos"
+VERSION_ID="9.6"
+PLATFORM_ID="platform:oc9"
+PRETTY_NAME="OpenCloudOS 9.6"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:opencloudos:opencloudos:9"
+HOME_URL="https://www.opencloudos.org/"
+BUG_REPORT_URL="https://bugs.opencloudos.tech/"
+
+### uname
+Linux VM-0-10-opencloudos 6.6.119-49.23.oc9.x86_64 #1 SMP Tue May 26 19:35:42 CST 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+### uptime
+ 17:25:54 up 59 days,  1:17,  1 user,  load average: 0.29, 0.12, 0.03
+
+### free
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.4Gi       229Mi       111Mi       2.3Gi       2.1Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+### lsblk
+NAME   SIZE TYPE FSTYPE  MOUNTPOINT
+sr0     19M rom  iso9660 
+vda     60G disk         
+└─vda1  60G part xfs     /
+
+### df -hT
+Filesystem     Type      Size  Used Avail Use% Mounted on
+/dev/vda1      xfs        60G   18G   43G  29% /
+devtmpfs       devtmpfs  4.0M     0  4.0M   0% /dev
+tmpfs          tmpfs     1.8G   12K  1.8G   1% /dev/shm
+tmpfs          tmpfs     732M  1.6M  730M   1% /run
+tmpfs          tmpfs     366M  8.0K  366M   1% /run/user/0
+
+### findmnt
+TARGET                          SOURCE      FSTYPE      OPTIONS
+/                               /dev/vda1   xfs         rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+├─/dev                          devtmpfs    devtmpfs    rw,nosuid,size=4096k,nr_inodes=463034,mode=755
+│ ├─/dev/hugepages              hugetlbfs   hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
+│ ├─/dev/mqueue                 mqueue      mqueue      rw,nosuid,nodev,noexec,relatime
+│ ├─/dev/shm                    tmpfs       tmpfs       rw,nosuid,nodev
+│ └─/dev/pts                    devpts      devpts      rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000
+├─/sys                          sysfs       sysfs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/debug           debugfs     debugfs     rw,nosuid,nodev,noexec,relatime
+│ │ └─/sys/kernel/debug/tracing tracefs     tracefs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/tracing         tracefs     tracefs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/fuse/connections    fusectl     fusectl     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/security        securityfs  securityfs  rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/cgroup              cgroup2     cgroup2     rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot
+│ ├─/sys/fs/pstore              pstore      pstore      rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/bpf                 bpf         bpf         rw,nosuid,nodev,noexec,relatime,mode=700
+│ └─/sys/kernel/config          configfs    configfs    rw,nosuid,nodev,noexec,relatime
+├─/proc                         proc        proc        rw,nosuid,nodev,noexec,relatime
+│ └─/proc/sys/fs/binfmt_misc    systemd-1   autofs      rw,relatime,fd=37,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=3519
+│   └─/proc/sys/fs/binfmt_misc  binfmt_misc binfmt_misc rw,nosuid,nodev,noexec,relatime
+├─/run                          tmpfs       tmpfs       rw,nosuid,nodev,size=748660k,nr_inodes=819200,mode=755
+│ └─/run/user/0                 tmpfs       tmpfs       rw,nosuid,nodev,relatime,size=374328k,nr_inodes=93582,mode=700
+└─/var/lib/nfs/rpc_pipefs       sunrpc      rpc_pipefs  rw,relatime
+
+### fstab
+#
+# /etc/fstab
+# Created by anaconda
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk'
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
+#
+UUID=9abcc1e2-c55a-45b9-a635-355ca66db551                /                       xfs     defaults        1 1
+#/dev/vda2               /boot/efi               vfat    noatime         1 2
+#tmpfs                   /dev/shm                tmpfs   defaults        0 0
+#devpts                  /dev/pts                devpts  gid=5,mode=620  0 0
+#sysfs                   /sys                    sysfs   defaults        0 0
+#proc                    /proc                   proc    defaults        0 0
+/www/swap    swap    swap    defaults    0 0
+
+### pvs/vgs/lvs

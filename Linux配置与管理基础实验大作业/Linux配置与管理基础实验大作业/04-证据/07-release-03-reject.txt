@@ -1,0 +1,13 @@
+## Thu Nov 26 05:55:45 PM CST 2026 bad candidate rejected (missing index.html)
+### source listing
+/srv/web_data/workspace/frontend/RD-002/about.html
+/srv/web_data/workspace/frontend/RD-002/release.json
+### rd-release RD-002 1.2.0 (expect reject)
+2026-11-26T17:55:45+08:00 REJECT: 缺少必需文件 index.html
+REJECT: 缺少必需文件 index.html
+rc=2
+
+### current unchanged
+releases/1.1.0
+### site still serving 1.1.0
+{  "version": "1.1.0",  "release_id": "RD-001",  "version_date": "2026-11-26",  "changes": "新增移动巡检端独立案例卡与详情页；首页页脚显示发布单 RD-001。"}

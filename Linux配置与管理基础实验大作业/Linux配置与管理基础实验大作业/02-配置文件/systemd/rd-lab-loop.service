@@ -1,0 +1,14 @@
+[Unit]
+Description=RD lab loop storage attach (file-simulated block device)
+DefaultDependencies=no
+After=local-fs-pre.target
+Before=local-fs.target
+Wants=local-fs-pre.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/bash -c 'FILE=/root/rd_delivery/lab-storage/rd-disk.img; if ! losetup -j "$FILE" | grep -q .; then losetup -fP "$FILE"; fi; vgchange -ay vg_web'
+
+[Install]
+WantedBy=local-fs.target

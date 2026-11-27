@@ -1,0 +1,15 @@
+#
+# /etc/fstab
+# Created by anaconda
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk'
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
+#
+UUID=9abcc1e2-c55a-45b9-a635-355ca66db551                /                       xfs     defaults        1 1
+#/dev/vda2               /boot/efi               vfat    noatime         1 2
+#tmpfs                   /dev/shm                tmpfs   defaults        0 0
+#devpts                  /dev/pts                devpts  gid=5,mode=620  0 0
+#sysfs                   /sys                    sysfs   defaults        0 0
+#proc                    /proc                   proc    defaults        0 0
+/www/swap    swap    swap    defaults    0 0
+UUID=5464803b-a10c-4bed-a1ad-3a6e0f4a05c4 /srv/web_data xfs defaults,nofail 0 0

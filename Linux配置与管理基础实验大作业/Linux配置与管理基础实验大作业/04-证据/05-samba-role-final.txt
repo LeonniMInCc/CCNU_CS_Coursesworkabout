@@ -1,0 +1,29 @@
+## 2026-11-26T18:00:32+08:00 FINAL samba role matrix
+### dev02 modify a.txt (write)
+putting file /tmp/permtest/a.txt as \permissions-test\a.txt (2.0 kb/s) (average 2.0 kb/s)
+### dev02 delete sub/b.txt
+### reader01 read index.html
+getting file \frontend\RD-001\index.html of size 1946 as /tmp/r1.html (1900.2 KiloBytes/sec) (average 1900.4 KiloBytes/sec)
+reader01 read bytes: 1946
+### reader01 write DENIED
+NT_STATUS_ACCESS_DENIED opening remote file \permissions-test\r1w.txt
+### reader01 mkdir DENIED
+NT_STATUS_ACCESS_DENIED making remote directory \permissions-test\r1dir
+### outsider01 DENIED
+session setup failed: NT_STATUS_LOGON_FAILURE
+### guest DENIED
+Anonymous login successful
+tree connect failed: NT_STATUS_ACCESS_DENIED
+### acl after
+# file: /srv/web_data/workspace/permissions-test
+# owner: root
+# group: rddev
+# flags: -s-
+user::rwx
+group::r-x
+group:rdread:r-x
+group:rddev:rwx
+mask::rwx
+other::---
+default:user::rwx
+default:group::r-x

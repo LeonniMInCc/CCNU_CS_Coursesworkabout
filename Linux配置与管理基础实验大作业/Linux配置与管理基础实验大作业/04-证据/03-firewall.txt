@@ -1,0 +1,75 @@
+### firewalld state
+running
+
+### active zones
+docker
+  interfaces: docker0 br-fabc3a82b562
+public
+  interfaces: eth0
+
+### public permanent
+public
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client mdns ssh
+  ports: 20/tcp 21/tcp 22/tcp 80/tcp 443/tcp 8888/tcp 23575/tcp 39000-40000/tcp 10118/tcp 5246/tcp 12361-12363/tcp 3000/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+### ipset names
+YJ-GLOBAL-INBLOCK
+YJ-GLOBAL-OUTBLOCK
+in_bt_user_accept_ipset
+in_bt_user_drop_ipset
+out_bt_user_accept_ipset
+out_bt_user_drop_ipset
+
+### iptables filter
+-P INPUT ACCEPT
+-P FORWARD DROP
+-P OUTPUT ACCEPT
+-N DOCKER
+-N DOCKER-BRIDGE
+-N DOCKER-CT
+-N DOCKER-FORWARD
+-N DOCKER-INTERNAL
+-N DOCKER-USER
+-N YJ-FIREWALL-INPUT
+-A INPUT -j YJ-FIREWALL-INPUT
+-A INPUT -p tcp -m tcp --tcp-flags FIN,SYN,RST,ACK SYN -m set --match-set YJ-GLOBAL-INBLOCK src -j DROP
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A OUTPUT -p tcp -m tcp --tcp-flags FIN,SYN,RST,ACK SYN -m set --match-set YJ-GLOBAL-OUTBLOCK dst -j DROP
+-A DOCKER ! -i docker0 -o docker0 -j DROP
+-A DOCKER ! -i br-fabc3a82b562 -o br-fabc3a82b562 -j DROP
+-A DOCKER-BRIDGE -o docker0 -j DOCKER
+-A DOCKER-BRIDGE -o br-fabc3a82b562 -j DOCKER
+-A DOCKER-CT -o docker0 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-CT -o br-fabc3a82b562 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-INTERNAL
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i docker0 -j ACCEPT
+-A DOCKER-FORWARD -i br-fabc3a82b562 -j ACCEPT
+-A YJ-FIREWALL-INPUT -s 77.239.124.118/32 -p tcp -m tcp --dport 22 -j REJECT --reject-with icmp-port-unreachable
+-A YJ-FIREWALL-INPUT -s 77.239.124.118/32 -p udp -m udp --dport 22 -j REJECT --reject-with icmp-port-unreachable
+-A YJ-FIREWALL-INPUT -s 139.162.182.29/32 -p tcp -m tcp --dport 22 -j REJECT --reject-with icmp-port-unreachable
+-A YJ-FIREWALL-INPUT -s 139.162.182.29/32 -p udp -m udp --dport 22 -j REJECT --reject-with icmp-port-unreachable
+
+### iptables nat
+-P PREROUTING ACCEPT
+-P INPUT ACCEPT
+-P OUTPUT ACCEPT
+-P POSTROUTING ACCEPT
+-N DOCKER
+-A PREROUTING -m addrtype --dst-type LOCAL -j DOCKER
+-A OUTPUT ! -d 127.0.0.0/8 -m addrtype --dst-type LOCAL -j DOCKER
+-A POSTROUTING -s 172.18.0.0/16 ! -o br-fabc3a82b562 -j MASQUERADE
+-A POSTROUTING -s 172.17.0.0/16 ! -o docker0 -j MASQUERADE

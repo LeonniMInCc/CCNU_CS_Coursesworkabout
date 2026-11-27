@@ -1,0 +1,14 @@
+## Thu Nov 26 05:49:09 PM CST 2026 rd-lab-loop unit
+### is-enabled
+enabled
+### findmnt --verify
+
+0 parse errors, 0 errors, 1 warning
+swap
+   [W] non-bind mount source /www/swap is a directory or regular file
+### fstab
+UUID=5464803b-a10c-4bed-a1ad-3a6e0f4a05c4 /srv/web_data xfs defaults,nofail 0 0
+### mount now
+/dev/mapper/vg_web-lv_web /srv/web_data xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+### loop
+/dev/loop0: [64769]:117558296 (/root/rd_delivery/lab-storage/rd-disk.img)

@@ -1,0 +1,23 @@
+## Thu Nov 26 05:56:21 PM CST 2026 health threshold alarm drill
+### force alert with RD_HEALTH_THRESH=1
+2026-11-26T17:56:21+08:00 OK mount /srv/web_data -> /dev/mapper/vg_web-lv_web xfs
+2026-11-26T17:56:21+08:00 disk 3% used, 6.8G avail, threshold 1%
+2026-11-26T17:56:21+08:00 ALERT: 容量超阈值: 3% >= 1%
+2026-11-26T17:56:21+08:00 OK service httpd active
+2026-11-26T17:56:21+08:00 OK service smb active
+2026-11-26T17:56:21+08:00 OK service wg-quick@wg0 active
+2026-11-26T17:56:21+08:00 OK http release version=1.0.0
+2026-11-26T17:56:21+08:00 backup latest=rd-backup-20261126_175616.tar.gz age=5s
+2026-11-26T17:56:21+08:00 RESULT warn=1 rc=0
+rc=1
+
+### normal restored
+2026-11-26T17:56:21+08:00 OK mount /srv/web_data -> /dev/mapper/vg_web-lv_web xfs
+2026-11-26T17:56:21+08:00 disk 3% used, 6.8G avail, threshold 85%
+2026-11-26T17:56:21+08:00 OK service httpd active
+2026-11-26T17:56:21+08:00 OK service smb active
+2026-11-26T17:56:21+08:00 OK service wg-quick@wg0 active
+2026-11-26T17:56:21+08:00 OK http release version=1.0.0
+2026-11-26T17:56:21+08:00 backup latest=rd-backup-20261126_175616.tar.gz age=5s
+2026-11-26T17:56:21+08:00 RESULT warn=0 rc=0
+rc=0

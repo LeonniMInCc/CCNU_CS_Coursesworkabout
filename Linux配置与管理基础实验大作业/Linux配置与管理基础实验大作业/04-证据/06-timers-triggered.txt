@@ -1,0 +1,41 @@
+## Thu Nov 26 05:56:15 PM CST 2026 timer-driven execution evidence
+### list-timers
+NEXT                            LEFT LAST                              PASSED UNIT                         ACTIVATES
+Thu 2026-11-26 18:00:23 CST  4min 7s Thu 2026-11-26 17:55:23 CST      52s ago rd-health.timer              rd-health.service
+Fri 2026-11-27 02:30:00 CST       8h -                                      - rd-backup.timer              rd-backup.service
+
+### journal rd-health (timer triggered)
+Nov 26 17:55:23 VM-0-10-opencloudos systemd[1]: Starting rd-health.service - RD course health check...
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 OK mount /srv/web_data -> /dev/mapper/vg_web-lv_web xfs
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 disk 3% used, 6.8G avail, threshold 85%
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 OK service httpd active
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 OK service smb active
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 OK service wg-quick@wg0 active
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 OK http release version=1.0.0
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 backup latest=rd-backup-20261126_175519.tar.gz age=4s
+Nov 26 17:55:23 VM-0-10-opencloudos rd-health.sh[2116748]: 2026-11-26T17:55:23+08:00 RESULT warn=0 rc=0
+Nov 26 17:55:23 VM-0-10-opencloudos systemd[1]: rd-health.service: Deactivated successfully.
+Nov 26 17:55:23 VM-0-10-opencloudos systemd[1]: Finished rd-health.service - RD course health check.
+
+### start rd-backup.service via systemd
+rc=0
+### rd-backup result
+○ rd-backup.service - RD course daily backup
+     Loaded: loaded (/etc/systemd/system/rd-backup.service; static)
+     Active: inactive (dead) since Thu 2026-11-26 17:56:16 CST; 1s ago
+TriggeredBy: ● rd-backup.timer
+    Process: 2117049 ExecStart=/opt/rd-course/scripts/rd-backup.sh (code=exited, status=0/SUCCESS)
+   Main PID: 2117049 (code=exited, status=0/SUCCESS)
+        CPU: 59ms
+
+Nov 26 17:56:16 VM-0-10-opencloudos systemd[1]: Starting rd-backup.service - RD course daily backup...
+Nov 26 17:56:16 VM-0-10-opencloudos rd-backup.sh[2117049]: 2026-11-26T17:56:16+08:00 backup source=/srv/web_data/site/releases/1.0.0
+Nov 26 17:56:16 VM-0-10-opencloudos rd-backup.sh[2117049]: 2026-11-26T17:56:16+08:00 backup ok: /opt/rd-course/backup/rd-backup-20261126_175616.tar.gz size=10484
+Nov 26 17:56:16 VM-0-10-opencloudos systemd[1]: rd-backup.service: Deactivated successfully.
+
+### journal rd-backup
+Nov 26 17:56:16 VM-0-10-opencloudos systemd[1]: Starting rd-backup.service - RD course daily backup...
+Nov 26 17:56:16 VM-0-10-opencloudos rd-backup.sh[2117049]: 2026-11-26T17:56:16+08:00 backup source=/srv/web_data/site/releases/1.0.0
+Nov 26 17:56:16 VM-0-10-opencloudos rd-backup.sh[2117049]: 2026-11-26T17:56:16+08:00 backup ok: /opt/rd-course/backup/rd-backup-20261126_175616.tar.gz size=10484
+Nov 26 17:56:16 VM-0-10-opencloudos systemd[1]: rd-backup.service: Deactivated successfully.
+Nov 26 17:56:16 VM-0-10-opencloudos systemd[1]: Finished rd-backup.service - RD course daily backup.

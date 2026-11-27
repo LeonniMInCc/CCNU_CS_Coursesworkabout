@@ -1,0 +1,13 @@
+# 星桥研发课程 · WireGuard 服务端
+# 仅提供服务器自身服务（SMB 445 / 管理），不做全隧道 NAT 与跨网转发。
+[Interface]
+Address = 10.23.10.1/24
+ListenPort = 51820
+PrivateKey = <SERVER_WG_PRIVATE_KEY_REDACTED>
+
+# 客户端 peer（Windows 10.23.10.20/32），2026-11-26 按 D4 追加
+# 2026-11-26 更换客户端密钥（原公钥作废，已从运行态移除）
+[Peer]
+PublicKey = DbabTn9aTbGfjY6AO95vbavF5m1o0kdaKD6vPjq81gA=
+AllowedIPs = 10.23.10.20/32
+PersistentKeepalive = 25
